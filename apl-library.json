@@ -1,0 +1,20 @@
+{
+  "name": "dj_datatables_view",
+  "package": "dj-datatables-view",
+  "version": "1.0.0",
+  "title": "مكتبة dj_datatables_view — مكتبة dj_datatables_view للغة APL للغة APL",
+  "description": "مكتبة dj_datatables_view للغة APL. كلمات عربية للغة APL تلف حزمة dj_datatables_view.",
+  "entry": "dj_datatables_view_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dj-datatables-view"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dj_datatables_view"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dj_datatables_view"
+}
